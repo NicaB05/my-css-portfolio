@@ -1,191 +1,123 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My CSS Portfolio</title>
-    <meta
-      name="description"
-      content="A beautiful, responsive CSS-only portfolio with dark mode."
-    />
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <!-- The Checkbox Hack for Dark Mode -->
-    <input type="checkbox" id="theme-toggle" class="theme-checkbox" hidden />
-
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Modern Font: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Link to existing styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Dark Mode Checkbox Hack (:checked controls the sibling .app-container theme) -->
+    <input type="checkbox" id="theme-toggle" class="theme-checkbox" hidden>
+    
     <div class="app-container">
-      <!-- Header & Nav -->
-      <header>
-        <div class="logo">Salonica.<span>dev</span></div>
-        <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden />
-        <nav>
-          <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-          </div>
+        <!-- Header and Navigation -->
+        <header>
+            <div class="logo">My<span>Portfolio</span></div>
+            
+            <!-- Mobile Hamburger Menu Control -->
+            <input type="checkbox" id="menu-toggle" class="menu-checkbox" hidden>
+            
+            <nav>
+                <label for="menu-toggle" class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <!-- Dark/Light Theme Slider visual target -->
+                <label for="theme-toggle" class="theme-toggle-label">
+                    <span class="slider"></span>
+                </label>
+            </nav>
+        </header>
 
-          <!-- Theme Toggle Button -->
-          <label
-            for="theme-toggle"
-            class="theme-toggle-label"
-            title="Toggle Dark/Light Mode"
-          >
-            <span class="slide"></span>
-          </label>
-          
-          <!-- Mobile Menu Button -->
-          <label for="menu-toggle" class="mobile-menu-btn">
-            <span></span>
-            <span></span>
-            <span></span>
-          </label>
-        </nav>
-      </header>
-
-      <!-- Hero Section -->
-      <section id="about" class="hero">
-        <div class="hero-content">
-          <p class="greeting">Hi, my name is</p>
-          <h1>Salonica Bunod</h1>
-          <h2>I build things for the web.</h2>
-          <p class="bio">
-            I'm a passionate web developer focused on creating masterful,
-            responsive, and user-friendly digital experiences using pure HTML
-            and CSS.
-          </p>
-          <a href="#projects" class="btn primary-btn">View My Work</a>
-        </div>
-        <div class="hero-image">
-          <div class="avatar-placeholder"></div>
-        </div>
-      </section>
-
-      <!-- Projects Section -->
-      <section id="projects" class="projects-section">
-        <h2 class="section-title">Some Things I've Built</h2>
-
-        <div class="projects-grid">
-          <!-- Project 1 -->
-          <article class="project-card">
-            <div
-              class="project-image"
-              style="
-                background: linear-gradient(135deg, #334155 0%, #0f172a 100%);
-              "
-            ></div>
-            <div class="project-info">
-              <h3>Responsive Login Page</h3>
-              <p>
-                A beautifully designed, mobile-friendly login page created using
-                only HTML and CSS. Features smooth transitions and modern
-                aesthetics.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/salonica-bunod/login-page"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link-btn"
-                  >View Code</a
-                >
-                <a
-                  href="https://salonica-login-demo.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link-btn outline-btn"
-                  >Live Demo</a
-                >
-              </div>
+        <!-- Main Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hello, world!</p>
+                <h1>I'm a Web Developer</h1>
+                <h2>Crafting Digital Experiences</h2>
+                <p class="bio">Welcome to my personal portfolio. It is designed using purely HTML and CSS to demonstrate core foundational frontend skills, complete with a dark mode toggle and responsive layout!</p>
+                <a href="#projects" class="btn primary-btn">View My Work</a>
             </div>
-          </article>
+            <!-- Empty div that CSS transforms into a styled placeholder, you can put an <img> here later -->
+            <div class="avatar-placeholder"></div>
+        </section>
 
-          <!-- Project 2 -->
-          <article class="project-card">
-            <div
-              class="project-image"
-              style="
-                background: linear-gradient(135deg, #475569 0%, #1e293b 100%);
-              "
-            ></div>
-            <div class="project-info">
-              <h3>CSS Landing Page</h3>
-              <p>
-                A vibrant, gradient-heavy landing page demonstrating the power
-                of pure CSS grid, flexbox, and modern CSS variables.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/salonica-bunod/landing-page"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link-btn"
-                  >View Code</a
-                >
-                <a
-                  href="https://salonica-landing.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link-btn outline-btn"
-                  >Live Demo</a
-                >
-              </div>
+        <!-- Projects Gallery Section -->
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="project-image" style="background-color: var(--primary);">
+                        <!-- Placeholder background color, replace with background-image via inline style or CSS class -->
+                    </div>
+                    <div class="project-info">
+                        <h3>Responsive Landing Page</h3>
+                        <p>A beautiful, minimalistic landing page showcasing modern HTML and CSS practices. Designed with focus on typography and spacing.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/yourusername/project1" target="_blank" rel="noopener noreferrer" class="link-btn outline-btn">View Code</a>
+                            <a href="https://project1.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-btn primary-btn">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="project-image" style="background-color: #3b82f6;">
+                        <!-- Placeholder background color -->
+                    </div>
+                    <div class="project-info">
+                        <h3>Interactive CSS Animations</h3>
+                        <p>An experimental project focusing purely on advanced CSS animations and transitions to bring life to web elements without JavaScript.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/yourusername/project2" target="_blank" rel="noopener noreferrer" class="link-btn outline-btn">View Code</a>
+                            <a href="https://project2.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-btn primary-btn">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="project-image" style="background-color: #f59e0b;">
+                        <!-- Placeholder background color -->
+                    </div>
+                    <div class="project-info">
+                        <h3>CSS Grid Dashboard</h3>
+                        <p>A complex dashboard layout utilizing CSS Grid. It elegantly handles multiple data cards, adapting flawlessly to both mobile and desktop screens.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/yourusername/project3" target="_blank" rel="noopener noreferrer" class="link-btn outline-btn">View Code</a>
+                            <a href="https://project3.vercel.app/" target="_blank" rel="noopener noreferrer" class="link-btn primary-btn">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-          </article>
+        </section>
 
-          <!-- Project 3 -->
-          <article class="project-card">
-            <div
-              class="project-image"
-              style="
-                background: linear-gradient(135deg, #115e59 0%, #042f2e 100%);
-              "
-            ></div>
-            <div class="project-info">
-              <h3>E-commerce UI Cards</h3>
-              <p>
-                A collection of product cards with interactive states, custom
-                hover animations, and responsive layout scaling.
-              </p>
-              <div class="project-links">
-                <a
-                  href="https://github.com/salonica-bunod/ecommerce-cards"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link-btn"
-                  >View Code</a
-                >
-                <a
-                  href="https://salonica-cards.vercel.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="link-btn outline-btn"
-                  >Live Demo</a
-                >
-              </div>
+        <!-- Footer / Contact Information -->
+        <footer id="contact">
+            <h2>Let's build something together!</h2>
+            <p>I am actively learning and always open to new opportunities to improve my skills. Feel free to connect or view my repositories on GitHub.</p>
+            <a href="mailto:hello@example.com" class="btn primary-btn">Get in Touch</a>
+            <div class="copyright">
+                &copy; 2026 My Portfolio. Built with Pure HTML & CSS.
             </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- Footer -->
-      <footer id="contact">
-        <h2>Get In Touch</h2>
-        <p>
-          I'm currently looking for new opportunities, my inbox is always open.
-          Whether you have a question or just want to say hi, I'll try my best
-          to get back to you!
-        </p>
-        <a href="mailto:hello@example.com" class="btn primary-btn">Say Hello</a>
-        <p class="copyright">
-          Designed & Built with CSS & HTML. Deployed on Vercel.
-        </p>
-      </footer>
+        </footer>
     </div>
-  </body>
+</body>
 </html>
